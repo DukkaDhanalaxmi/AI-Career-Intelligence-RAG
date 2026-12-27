@@ -569,6 +569,16 @@ I enjoy building practical AI applications and continuously improving my technic
 
 ---
 
+🌐 Live Demo
+
+AI Career Intelligence – Multi-Document RAG Assistant
+
+Try the live application:
+
+https://ai-career-intelligence-rag-fdexogeydtqoj9pzdjthav.streamlit.app/
+
+🚀 Launch AI Career Intelligence App
+
 ## ⭐ Support
 
 If you find this project useful or interesting, feel free to explore the repository and share your feedback.
